@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "upload:videos": "node scripts/sync-spaces.mjs"
+    "upload:videos": "node scripts/sync-spaces.mjs",
+    "make:thumbnails": "node scripts/make-game-thumbnails.mjs",
+    "optimize:images": "node scripts/optimize-source-images.mjs"
   },
   "dependencies": {
     "gsap": "^3.12.5",
