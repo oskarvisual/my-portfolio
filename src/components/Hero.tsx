@@ -144,12 +144,17 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
       className="relative min-h-[100svh] w-full flex flex-col justify-between overflow-hidden bg-paper pt-24 md:pt-28 pb-10 px-6 md:px-12 selection:bg-accent/20"
     >
       {/* 1. Oversized Editorial Background Typography */}
+      {/* NOTE: centering is done with flex on a full-bleed absolute layer (not a translate),
+          because GSAP animates `y`/`scale` on this node and would override a Tailwind
+          translate-based centering, making the word drift away from the vertical center. */}
       <div
-        ref={bgTextRef}
         aria-hidden="true"
-        className="pointer-events-none select-none absolute inset-x-0 top-1/2 -translate-y-1/2 flex items-center justify-center overflow-hidden z-0"
+        className="pointer-events-none select-none absolute inset-0 flex items-center justify-center overflow-hidden z-0"
       >
-        <span className="font-sans font-black text-[28vw] leading-none tracking-tighter text-ink/[0.04] whitespace-nowrap uppercase">
+        <span
+          ref={bgTextRef}
+          className="font-sans font-black text-[28vw] leading-none tracking-tighter text-ink/[0.04] whitespace-nowrap uppercase"
+        >
           OSCAR
         </span>
       </div>
@@ -179,17 +184,18 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-sans tracking-tight text-ink leading-[1.08]">
             <span className="font-extrabold block">Full-Stack</span>
             <span className="font-editorial italic font-normal text-accent block mt-1 md:mt-2">
-              Ecommerce Developer.
+              Developer
             </span>
           </h1>
 
           {/* Supporting Copy */}
           <div className="space-y-2 max-w-xl text-ink-muted font-sans text-base sm:text-lg md:text-xl font-light leading-relaxed">
             <p className="text-ink font-normal">
-              I build ecommerce systems that sell, scale, and actually work.
+              I build software that sells, scales, and actually works.
             </p>
             <p className="text-sm sm:text-base text-ink-muted">
-              15+ years building ecommerce platforms, custom applications, integrations, and automation for real businesses.
+              15+ years building ecommerce platforms, custom applications, integrations, and
+              automation for real businesses.
             </p>
           </div>
 

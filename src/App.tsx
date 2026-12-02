@@ -11,6 +11,9 @@ const CartStory = React.lazy(() =>
 const WhatIBuild = React.lazy(() =>
   import('./components/WhatIBuild').then((m) => ({ default: m.WhatIBuild }))
 );
+const TechStack = React.lazy(() =>
+  import('./components/TechStack').then((m) => ({ default: m.TechStack }))
+);
 const Projects = React.lazy(() =>
   import('./components/Projects').then((m) => ({ default: m.Projects }))
 );
@@ -55,25 +58,28 @@ export const App: React.FC = () => {
           {/* 3. Pinned Scroll-Driven Cart Story */}
           <CartStory />
 
-          {/* 4. What I Build: Horizontal Collapsible with Playful Animations */}
+          {/* 4. Detailed Technology Toolkit (Languages, Frameworks & Data) */}
+          <TechStack />
+
+          {/* 5. What I Build: Horizontal Collapsible with Playful Animations */}
           <WhatIBuild />
 
-          {/* 5. Selected Projects & Architectures */}
+          {/* 6. Selected Projects & Architectures */}
           <Projects />
 
-          {/* 6. CV & 15+ Years Timeline */}
+          {/* 7. CV & 15+ Years Timeline */}
           <ExperienceTimeline />
 
-          {/* 7. Cross-Industry Domain Expertise */}
+          {/* 8. Cross-Industry Domain Expertise */}
           <IndustryStages />
 
-          {/* 8. Proof in Numbers & Impact Metrics */}
+          {/* 9. Proof in Numbers & Impact Metrics */}
           <ImpactStats />
 
-          {/* 9. My Games (3-column section before Footer) */}
+          {/* 10. My Games (3-column section before Footer) */}
           <Games />
 
-          {/* 10. Direct Contact Footer with Typewriter Email & Socials */}
+          {/* 11. Direct Contact Footer with Typewriter Email & Socials */}
           <Footer />
         </Suspense>
       </main>

@@ -308,7 +308,7 @@ export const HeroPhone: React.FC<HeroPhoneProps> = ({
                   Oscar Fernandez
                 </h3>
                 <p className="font-mono text-[9px] text-white/70 uppercase tracking-wider">
-                  Full-Stack Ecommerce Engineer
+                  Full-Stack Software Engineer
                 </p>
               </div>
 

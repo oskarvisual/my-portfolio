@@ -1,6 +1,6 @@
-# Oscar Fernandez — Full-Stack Ecommerce Developer Portfolio
+# Oscar Fernandez — Full-Stack Developer Portfolio
 
-This site presents Oscar Fernandez's work as a full-stack ecommerce engineer and systems architect. It covers ecommerce platforms, integrations, infrastructure, warehouse software, AI applications, and professional experience.
+This site presents Oscar Fernandez's work as a senior full-stack software engineer and systems architect. It covers ecommerce platforms, backend services, integrations, infrastructure, automation, AI-powered applications, and professional experience.
 
 ## Primary links
 
@@ -12,9 +12,12 @@ This site presents Oscar Fernandez's work as a full-stack ecommerce engineer and
 
 ## Topics covered
 
+- Technology stack: PHP, Laravel, JavaScript, TypeScript, Python, React, Node.js, MySQL, PostgreSQL, and Redis.
 - Ecommerce engineering: WooCommerce, Shopify Plus, BigCommerce, custom plugins, checkout, catalog, and search architecture.
 - Integrations and automation: APIs, webhooks, queues, ERP, ShipStation, Finale Inventory, Salesforce, n8n, and Make.
 - Infrastructure and performance: Linux, AWS, DigitalOcean, Nginx, Redis, Cloudflare, and Core Web Vitals.
+- DevOps and reliability: Git, GitHub Actions, CI/CD, New Relic, monitoring, and automated deployments.
+- AI and intelligent automation: LLM integrations, AI agents, workflow automation, and AI-powered applications.
 - Custom software: Python, FastAPI, React, Retool, warehouse scanning, and operational tooling.
 
 ## Contact

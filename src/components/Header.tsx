@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 
 const NAV_ITEMS = [
   { label: 'Story', target: 'cart-story' },
+  { label: 'Stack', target: 'tech-stack' },
   { label: 'Capabilities', target: 'what-i-build' },
   { label: 'Projects', target: 'projects' },
   { label: 'Experience', target: 'experience' },

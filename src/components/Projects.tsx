@@ -12,9 +12,29 @@ interface Project {
   urlLabel?: string;
 }
 
+const RENDR_PROJECT: Project = {
+  number: '01',
+  title: 'Rendr – AI Creative Studio & Multi-Tenant SaaS Platform',
+  clientType: 'AI-Powered Creative Studio · Multi-Tenant SaaS · Full-Stack Platform',
+  highlightMetric: 'Brand-Aware AI Generation · Workspace-Scoped Architecture',
+  description:
+    'Designed and engineered Rendr, an AI-powered creative platform that helps brands and ecommerce teams produce visual content while maintaining a consistent brand identity. The platform brings together brand management, curated creative references, avatars, and AI generation in a collaborative studio. Built as a full-stack TypeScript monorepo, Rendr includes a workspace-scoped API, asynchronous generation workers, granular permissions, credit management, and an internal administration console for operating and curating the platform.',
+  architecturePoints: [
+    'Brand-Aware Creative Studio: A collaborative workspace where teams manage brand identity, select creative references and avatars, and generate visual assets.',
+    'Multi-Tenant Architecture: Workspace-scoped data access, role-based permissions, and isolated customer assets designed to support multiple organizations securely.',
+    'Asynchronous AI Generation: Redis and BullMQ workers process creative jobs in the background, with centralized integration through the KIE AI gateway.',
+    'Internal Administration Console: Dedicated tools for managing platform content, publishing approved references and avatars, and controlling operator access through granular permissions.',
+    'Shared Contracts & Modular Monorepo: Zod schemas and shared packages connect the applications, API, workers, and domain logic, helping keep data consistent across the platform.',
+    'Production Delivery & Quality Gates: Automated testing, database migrations, and CI/CD pipelines support separate staging and production environments.',
+  ],
+  stack: ['TypeScript', 'React', 'Fastify', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Zod', 'S3 / Cloudflare R2', 'KIE AI', 'Docker', 'GitHub Actions'],
+  urlLabel: 'Full-Stack SaaS Platform',
+};
+
 const PROJECTS: Project[] = [
+  RENDR_PROJECT,
   {
-    number: '01',
+    number: '02',
     title: 'Great Old Broads for Wilderness – Enterprise Platform & Custom UX/UI Design System',
     clientType: 'National Conservation Non-Profit (US)',
     highlightMetric: 'Custom UX/UI Design System · 20+ Native Gutenberg Blocks · Monorepo',
@@ -40,7 +60,7 @@ const PROJECTS: Project[] = [
     urlLabel: 'Under Construction',
   },
   {
-    number: '02',
+    number: '03',
     title: 'AT3 Tactical – Custom Enterprise Ecommerce Engine & 14 Bespoke Plugins',
     clientType: 'AT3 Tactical · High-Volume Technical Commerce',
     highlightMetric: '$45M+ Lifetime GMV · Bespoke Theme · 14 Custom Plugins',
@@ -69,7 +89,7 @@ const PROJECTS: Project[] = [
     urlLabel: 'Visit Storefront',
   },
   {
-    number: '03',
+    number: '04',
     title: 'bAInners – AI Image Banners',
     clientType: 'Shopify App Store · Visual AI Commerce',
     highlightMetric: '10x Faster Campaign Turnaround · Multi-Ratio AI Assets',
@@ -95,7 +115,7 @@ const PROJECTS: Project[] = [
     urlLabel: 'View Live App',
   },
   {
-    number: '04',
+    number: '05',
     title: 'AI Product Questions & Answers',
     clientType: 'Shopify App Store · Conversational Commerce',
     highlightMetric: 'Automated Customer Inquiry Resolution · Conversion Uplift',
@@ -119,22 +139,6 @@ const PROJECTS: Project[] = [
     ],
     url: 'https://orivisdev.shop/app/ai-product-questions-answers/',
     urlLabel: 'View Live App',
-  },
-  {
-    number: '05',
-    title: 'BrAIker – Trading Bot Fleet Control Room',
-    clientType: 'FinTech & Algorithmic Trading Platform',
-    highlightMetric: 'Deterministic Risk Gates · Multi-Agent Alpaca Fleet',
-    description:
-      'A multi-user paper-trading control room and autonomous bot fleet operations platform for US equities via Alpaca Paper. Combines deterministic execution signals, isolated virtual capital, strict survival gates, and complete trade auditability.',
-    architecturePoints: [
-      'Multi-bot execution engine with isolated capital boundaries and adaptive drawdown survival bands',
-      'Bot Manager operations interface with confirmation-first controls and real-time Telegram alerts',
-      'Scheduled global portfolio reconciliation, persistent scheduler leases, and mark-to-market performance tracking',
-    ],
-    stack: ['Next.js', 'TypeScript', 'Prisma ORM', 'MySQL 8', 'Alpaca API', 'Telegram Bot API', 'OpenAI API'],
-    url: 'https://github.com/oskarvisual/braiker',
-    urlLabel: 'View on GitHub',
   },
   {
     number: '06',

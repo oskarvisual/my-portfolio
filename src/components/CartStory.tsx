@@ -251,18 +251,18 @@ export const CartStory: React.FC = () => {
           { opacity: 1, scale: 1, y: 0, duration: 0.7, ease: 'power3.out' },
           4.7
         )
-        // Stagger languages inside Scene 3
+        // Stagger languages inside Scene 3 (primary tech cards)
         .fromTo(
-          '.scene3-tech',
+          '.scene3-card',
           { opacity: 0, y: 12 },
-          { opacity: 1, y: 0, stagger: 0.08, duration: 0.5, ease: 'power2.out' },
+          { opacity: 1, y: 0, stagger: 0.05, duration: 0.4, ease: 'power2.out' },
           5.0
         );
 
       // --- TRANSITION 3 -> 4 ---
       masterTl
         // Scene 3 mascots fade
-        .to('.mascot-scene-3', { opacity: 0, scale: 0.8, duration: 0.4 }, 6.0)
+        .to('.mascot-scene-3', { opacity: 0, scale: 0.8, duration: 0.4 }, 6.15)
         // Scene 3 exits
         .to(
           scene3Ref.current,
@@ -273,7 +273,7 @@ export const CartStory: React.FC = () => {
             ease: 'power2.in',
             pointerEvents: 'none',
           },
-          6.1
+          6.25
         )
         // Scene 4 enters
         .to(
@@ -285,21 +285,21 @@ export const CartStory: React.FC = () => {
             ease: 'power2.out',
             pointerEvents: 'auto',
           },
-          6.6
+          6.75
         )
         // Flow nodes stagger
         .fromTo(
           '.scene4-node',
           { opacity: 0, scale: 0.9 },
           { opacity: 1, scale: 1, stagger: 0.1, duration: 0.6, ease: 'back.out(1.4)' },
-          6.8
+          6.95
         )
         // Floating ecosystem tools stagger
         .fromTo(
           '.scene4-tool',
           { opacity: 0, y: 10 },
           { opacity: 1, y: 0, stagger: 0.06, duration: 0.5, ease: 'power2.out' },
-          7.2
+          7.35
         );
 
       // --- TRANSITION 4 -> 5 ---
@@ -314,7 +314,7 @@ export const CartStory: React.FC = () => {
             ease: 'power2.in',
             pointerEvents: 'none',
           },
-          8.2
+          8.45
         )
         // Scene 5 enters
         .to(
@@ -326,13 +326,13 @@ export const CartStory: React.FC = () => {
             ease: 'power2.out',
             pointerEvents: 'auto',
           },
-          8.7
+          8.95
         )
         .fromTo(
           '.scene5-cta',
           { opacity: 0, y: 15 },
           { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out' },
-          9.1
+          9.35
         );
     };
 
@@ -507,6 +507,7 @@ export const CartStory: React.FC = () => {
                   { name: 'WooCommerce', role: 'Bedrock · HPOS · WP-CLI · Plugins' },
                   { name: 'Shopify Plus', role: 'Theme Dev · Liquid · Custom Apps' },
                   { name: 'BigCommerce', role: 'B2B Portals & Complex Catalogs' },
+                  { name: 'PrestaShop', role: 'Custom Modules & Storefronts' },
                 ].map((plat) => (
                   <div
                     key={plat.name}
@@ -537,6 +538,9 @@ export const CartStory: React.FC = () => {
                     'Warehouse & inventory sync.',
                     'Algolia instant search.',
                     'Product feeds & fulfillment.',
+                    'Stripe & Authorize.Net payments.',
+                    'Sezzle installment payments.',
+                    'ShipStation fulfillment & Finale Inventory.',
                   ].map((cap) => (
                     <span
                       key={cap}
@@ -566,7 +570,7 @@ export const CartStory: React.FC = () => {
                 </p>
               </div>
 
-              {/* Progressively Introduced Tech Stack: 3 Columns x 2 Rows so JS/TS fit comfortably */}
+              {/* Progressively Introduced Tech Stack */}
               <div className="pt-1">
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
                   {[
@@ -579,7 +583,7 @@ export const CartStory: React.FC = () => {
                   ].map((item) => (
                     <div
                       key={item.tech}
-                      className="scene3-tech p-2.5 sm:p-3 rounded-xl border border-ink/10 bg-warm-50 text-center hover:border-accent/40 transition-colors"
+                      className="scene3-card p-2.5 sm:p-3 rounded-xl border border-ink/10 bg-warm-50 text-center hover:border-accent/40 transition-colors"
                     >
                       <span className="font-mono text-sm sm:text-base font-bold text-ink block">
                         {item.tech}
@@ -598,17 +602,7 @@ export const CartStory: React.FC = () => {
                   Infrastructure &amp; Server Environments
                 </p>
                 <div className="flex flex-wrap gap-1.5">
-                  {[
-                    'Linux',
-                    'Docker',
-                    'DigitalOcean',
-                    'AWS',
-                    'Nginx',
-                    'Apache',
-                    'PHP-FPM',
-                    'Redis',
-                    'Cloudflare',
-                  ].map((infra) => (
+                  {['Linux', 'Docker', 'DigitalOcean', 'AWS', 'Nginx', 'Apache', 'PHP-FPM', 'Redis', 'Cloudflare'].map((infra) => (
                     <span
                       key={infra}
                       className="scene3-tech px-2.5 py-0.5 rounded-md bg-warm-100/80 border border-ink/10 font-mono text-[11px] text-ink font-medium"
@@ -627,6 +621,15 @@ export const CartStory: React.FC = () => {
                 <p className="text-ink-muted">
                   I work across the stack to solve the problem — not just the ticket.
                 </p>
+                <div className="pt-3">
+                  <button
+                    type="button"
+                    onClick={() => document.getElementById('tech-stack')?.scrollIntoView({ behavior: 'smooth' })}
+                    className="inline-flex items-center gap-2 rounded-full border border-ink/20 px-4 py-2 font-mono text-[11px] uppercase tracking-wider text-ink transition-colors hover:border-accent hover:bg-accent hover:text-paper focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
+                    View full stack <span aria-hidden="true">→</span>
+                  </button>
+                </div>
               </div>
             </div>
 

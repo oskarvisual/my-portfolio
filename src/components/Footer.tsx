@@ -229,7 +229,7 @@ export const Footer: React.FC = () => {
         {/* Minimal Colophon & Back to Top */}
         <div className="border-t border-ink/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-ink-muted">
           <div>
-            © {new Date().getFullYear()} Oscar Fernandez · Senior Full-Stack Ecommerce Developer · Lima, Peru (GMT -5)
+            © {new Date().getFullYear()} Oscar Fernandez · Senior Full-Stack Software Engineer · Lima, Peru (GMT -5)
           </div>
 
           <button
