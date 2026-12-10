@@ -12,29 +12,56 @@ interface Project {
   urlLabel?: string;
 }
 
-const RENDR_PROJECT: Project = {
-  number: '01',
-  title: 'Rendr – AI Creative Studio & Multi-Tenant SaaS Platform',
-  clientType: 'AI-Powered Creative Studio · Multi-Tenant SaaS · Full-Stack Platform',
-  highlightMetric: 'Brand-Aware AI Generation · Workspace-Scoped Architecture',
+const NOXGEAR_PROJECT: Project = {
+  number: '02',
+  title: 'Noxgear – Custom Post-Purchase Upsell & Payment Orchestration Engine',
+  clientType: 'Ecommerce · Payment Engineering · Conversion Optimization',
+  highlightMetric: 'One-Click Post-Purchase Upsells · Secure Payment Orchestration',
   description:
-    'Designed and engineered Rendr, an AI-powered creative platform that helps brands and ecommerce teams produce visual content while maintaining a consistent brand identity. The platform brings together brand management, curated creative references, avatars, and AI generation in a collaborative studio. Built as a full-stack TypeScript monorepo, Rendr includes a workspace-scoped API, asynchronous generation workers, granular permissions, credit management, and an internal administration console for operating and curating the platform.',
+    'Designed and engineered a custom post-purchase upsell engine for Noxgear, enabling customers to purchase additional products with a single click after completing their initial checkout, without re-entering payment information. Built on top of WooCommerce and Stripe, the solution orchestrates secure payment reuse, dynamic offer acceptance, Strong Customer Authentication (SCA), and order fulfillment synchronization. The system was designed to maximize Average Order Value (AOV) while maintaining payment integrity and a frictionless customer experience.',
   architecturePoints: [
-    'Brand-Aware Creative Studio: A collaborative workspace where teams manage brand identity, select creative references and avatars, and generate visual assets.',
-    'Multi-Tenant Architecture: Workspace-scoped data access, role-based permissions, and isolated customer assets designed to support multiple organizations securely.',
-    'Asynchronous AI Generation: Redis and BullMQ workers process creative jobs in the background, with centralized integration through the KIE AI gateway.',
-    'Internal Administration Console: Dedicated tools for managing platform content, publishing approved references and avatars, and controlling operator access through granular permissions.',
-    'Shared Contracts & Modular Monorepo: Zod schemas and shared packages connect the applications, API, workers, and domain logic, helping keep data consistent across the platform.',
-    'Production Delivery & Quality Gates: Automated testing, database migrations, and CI/CD pipelines support separate staging and production environments.',
+    'One-Click Post-Purchase Engine: Custom upsell architecture designed to increase revenue per transaction without introducing additional checkout friction.',
+    'Stripe Payment Orchestration: Integration with Stripe Unified Payment Experience (UPE), reusable payment methods, and additional payment authorization flows.',
+    'Dynamic 3D Secure Authentication: Handles additional authentication requirements while preserving the continuity of the post-purchase experience.',
+    'Secure Token-Based Architecture: Time-limited transaction tokens with a 15-minute expiration window to protect post-purchase operations.',
+    'Order Lifecycle Management: Coordinated WooCommerce order and payment states to maintain transaction consistency throughout the upsell journey.',
+    'Fulfillment Synchronization: ShipStation integration with payment-aware order handling, preventing premature fulfillment of unpaid transactions.',
   ],
-  stack: ['TypeScript', 'React', 'Fastify', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Zod', 'S3 / Cloudflare R2', 'KIE AI', 'Docker', 'GitHub Actions'],
-  urlLabel: 'Full-Stack SaaS Platform',
+  stack: [
+    'PHP',
+    'WooCommerce',
+    'JavaScript',
+    'Stripe API',
+    'Stripe UPE',
+    '3D Secure',
+    'REST APIs',
+    'ShipStation',
+  ],
+  urlLabel: 'Full-Stack Commerce Engine',
 };
 
 const PROJECTS: Project[] = [
-  RENDR_PROJECT,
   {
-    number: '02',
+    number: '01',
+    title: 'Rendr – AI Creative Studio & Multi-Tenant SaaS Platform',
+    clientType: 'AI-Powered Creative Studio · Multi-Tenant SaaS · Full-Stack Platform',
+    highlightMetric: 'Brand-Aware AI Generation · Workspace-Scoped Architecture',
+    description:
+      'Designed and engineered Rendr, an AI-powered creative platform that helps brands and ecommerce teams produce visual content while maintaining a consistent brand identity. The platform brings together brand management, curated creative references, avatars, and AI generation in a collaborative studio. Built as a full-stack TypeScript monorepo, Rendr includes a workspace-scoped API, asynchronous generation workers, granular permissions, credit management, and an internal administration console for operating and curating the platform.',
+    architecturePoints: [
+      'Brand-Aware Creative Studio: A collaborative workspace where teams manage brand identity, select creative references and avatars, and generate visual assets.',
+      'Multi-Tenant Architecture: Workspace-scoped data access, role-based permissions, and isolated customer assets designed to support multiple organizations securely.',
+      'Asynchronous AI Generation: Redis and BullMQ workers process creative jobs in the background, with centralized integration through the KIE AI gateway.',
+      'Internal Administration Console: Dedicated tools for managing platform content, publishing approved references and avatars, and controlling operator access through granular permissions.',
+      'Shared Contracts & Modular Monorepo: Zod schemas and shared packages connect the applications, API, workers, and domain logic, helping keep data consistent across the platform.',
+      'Production Delivery & Quality Gates: Automated testing, database migrations, and CI/CD pipelines support separate staging and production environments.',
+    ],
+    stack: ['TypeScript', 'React', 'Fastify', 'PostgreSQL', 'Prisma', 'Redis', 'BullMQ', 'Zod', 'S3 / Cloudflare R2', 'KIE AI', 'Docker', 'GitHub Actions'],
+    urlLabel: 'Under Construction',
+  },
+  NOXGEAR_PROJECT,
+  {
+    number: '03',
     title: 'Great Old Broads for Wilderness – Enterprise Platform & Custom UX/UI Design System',
     clientType: 'National Conservation Non-Profit (US)',
     highlightMetric: 'Custom UX/UI Design System · 20+ Native Gutenberg Blocks · Monorepo',
@@ -60,7 +87,7 @@ const PROJECTS: Project[] = [
     urlLabel: 'Under Construction',
   },
   {
-    number: '03',
+    number: '04',
     title: 'AT3 Tactical – Custom Enterprise Ecommerce Engine & 14 Bespoke Plugins',
     clientType: 'AT3 Tactical · High-Volume Technical Commerce',
     highlightMetric: '$45M+ Lifetime GMV · Bespoke Theme · 14 Custom Plugins',
@@ -87,32 +114,6 @@ const PROJECTS: Project[] = [
     ],
     url: 'https://www.at3tactical.com',
     urlLabel: 'Visit Storefront',
-  },
-  {
-    number: '04',
-    title: 'bAInners – AI Image Banners',
-    clientType: 'Shopify App Store · Visual AI Commerce',
-    highlightMetric: '10x Faster Campaign Turnaround · Multi-Ratio AI Assets',
-    description:
-      'AI-powered promotional banner studio engineered for high-growth Shopify stores. Generates on-brand campaign banners, countdown timers, and announcement bars directly from store products in seconds without design agency turnaround bottlenecks.',
-    architecturePoints: [
-      'Shopify Theme App Extensions (Liquid App Blocks) for zero theme code pollution',
-      'Generative AI prompt synthesis pipeline with brand style presets & multi-aspect ratio rendering',
-      'Automated campaign scheduler, banner asset gallery manager, and real-time click-through analytics',
-      'Automated workflow & event triggers orchestrating asset generation and webhook dispatch via n8n',
-    ],
-    stack: [
-      'Shopify App Bridge',
-      'React',
-      'Node.js',
-      'Generative AI',
-      'n8n',
-      'Liquid',
-      'PostgreSQL',
-      'Tailwind CSS',
-    ],
-    url: 'https://orivisdev.shop/app/bainners-ai-image-banners/',
-    urlLabel: 'View Live App',
   },
   {
     number: '05',

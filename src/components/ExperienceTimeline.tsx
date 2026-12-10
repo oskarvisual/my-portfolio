@@ -34,10 +34,11 @@ const CAREER_DATA: CareerRole[] = [
     keyMetric: '⚡ 30% Turnaround Acceleration',
     bullets: [
       'Delivered client solutions ranging from high-performing custom WordPress platforms to bespoke web applications built from scratch.',
+      'Built production projects across Python, PHP, and JavaScript, covering custom web platforms, internal tooling, and REST API integrations.',
       'Configured Linux hosting environments (Apache, Nginx, PHP, MySQL) and custom payment gateway integrations.',
       'Consistently delivered production-grade solutions cutting client time-to-market by ~30%.',
     ],
-    skills: ['PHP', 'WordPress', 'Linux', 'MySQL', 'JavaScript', 'Apache / Nginx'],
+    skills: ['PHP', 'Python', 'JavaScript', 'WordPress', 'Linux', 'MySQL', 'Apache / Nginx', 'REST APIs'],
   },
   {
     id: 'disiswork',
@@ -69,8 +70,9 @@ const CAREER_DATA: CareerRole[] = [
       'Enabled enterprise clients to compress recruitment cycles by up to 80% through automated candidate screening.',
       'Automated psychological evaluation report pipelines with background processing and PDF generation, reducing manual workload by up to 90%.',
       'Designed and documented clean RESTful APIs with webhooks for third-party ATS integrations and candidate profile data syndication.',
+      'Owned the full infrastructure stack — Linux servers, cloud infrastructure, and deployment pipelines — alongside Python, PHP, and JavaScript services powering the platform.',
     ],
-    skills: ['System Architecture', 'PHP', 'AngularJS', 'REST APIs & Webhooks', 'MySQL', 'PDF Automation'],
+    skills: ['System Architecture', 'Linux', 'Cloud Infrastructure', 'Python', 'PHP', 'JavaScript', 'REST APIs & Webhooks', 'MySQL', 'PDF Automation'],
   },
   {
     id: 'limadot',

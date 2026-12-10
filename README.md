@@ -33,11 +33,11 @@ This repository contains the source code for the personal portfolio of **Oscar F
     3. *Infrastructure & Performance* (Linux, AWS, DigitalOcean, Nginx, Redis, Cloudflare, Core Web Vitals)
     4. *Custom Tools & Delivery* (Retool, custom WP plugins, Python/CLI tools, QA testing, versioned CI deployments)
 * **Recent Projects & Architectures**:
-  1. **Great Old Broads for Wilderness** · *National Conservation Non-Profit (US)* — Bespoke UX/UI design system with 20+ native Gutenberg blocks (React + PHP SSR) in a modular monorepo (`● Under Construction`).
-  2. **AT3 Tactical – Custom Enterprise Ecommerce Engine & 14 Bespoke Plugins** · *High-Volume Technical Retail* — $45M+ lifetime GMV WooCommerce flagship with Algolia search, AWS S3/CloudFront offload, Finale Inventory RMA reconciliation, automated affiliate syndication feeds, and ShipStation dispatch.
-  3. **bAInners – AI Image Banners** · *Shopify App Store* — Generative AI promotional banner studio with n8n workflow automation and Theme App Extensions.
-  4. **AI Product Questions & Answers** · *Shopify App Store* — Pre-purchase conversational AI concierge grounded on product specs with n8n background pipelines.
-  5. **BrAIker – Trading Bot Fleet Control Room** · *FinTech & Algorithmic Trading* — Multi-user autonomous paper-trading platform for US equities via Alpaca Paper API with strict risk gates.
+  1. **Rendr – AI Creative Studio & Multi-Tenant SaaS Platform** · *Full-Stack SaaS Platform* — Brand-aware AI generation studio with workspace-scoped multi-tenant API, async BullMQ workers, granular permissions, and an internal admin console (`● Under Construction`).
+  2. **Noxgear – Custom Post-Purchase Upsell & Payment Orchestration Engine** · *Ecommerce & Payment Engineering* — One-click post-purchase upsells on WooCommerce + Stripe UPE with reusable payment methods, dynamic 3D Secure, token-based transaction security, and ShipStation fulfillment sync.
+  3. **Great Old Broads for Wilderness** · *National Conservation Non-Profit (US)* — Bespoke UX/UI design system with 20+ native Gutenberg blocks (React + PHP SSR) in a modular monorepo (`● Under Construction`).
+  4. **AT3 Tactical – Custom Enterprise Ecommerce Engine & 14 Bespoke Plugins** · *High-Volume Technical Retail* — $45M+ lifetime GMV WooCommerce flagship with Algolia search, AWS S3/CloudFront offload, Finale Inventory RMA reconciliation, automated affiliate syndication feeds, and ShipStation dispatch.
+  5. **AI Product Questions & Answers** · *Shopify App Store* — Pre-purchase conversational AI concierge grounded on product specs with n8n background pipelines.
   6. **Wave Putaway App & Python Logistics API** · *Industrial Warehouse Software* — Ruggedized mobile station (Retool Mobile + Zebra) and Python FastAPI backend with cart concurrency lock, split putaway, and 50% dock-to-stock acceleration.
 * **Experience Timeline**:
   * 15+ years career timeline detailing roles as Head of Development, Senior Architect, and Lead Engineer.

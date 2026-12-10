@@ -76,7 +76,7 @@ const INDUSTRY_VERTICALS: IndustryVertical[] = [
     hardProblem:
       'Building commercial AI apps requires strict API cost control, low-latency prompt synthesis, and rock-solid event-driven background queues. In FinTech, automated trading bots demand isolated virtual capital and strict survival gates.',
     deliverables:
-      'Engineered bAInners AI Banner Studio and AI Product Q&A for Shopify with n8n workflow triggers and GraphQL APIs. Developed BrAIker: an autonomous multi-user trading bot fleet control room on Alpaca Paper with deterministic drawdown limits.',
+      'Engineered the Noxgear post-purchase upsell and payment orchestration engine on WooCommerce and Stripe, plus AI Product Q&A for Shopify with n8n workflow triggers and GraphQL APIs. Developed BrAIker: an autonomous multi-user trading bot fleet control room on Alpaca Paper with deterministic drawdown limits.',
     domainTags: ['Shopify App Bridge', 'OpenAI API', 'n8n Workflows', 'Alpaca Paper API', 'Prisma / MySQL', 'Redis Queues'],
     videoSrc: getCdnVideoUrl(saasVideo, 'industry_saas.mp4'),
   },
