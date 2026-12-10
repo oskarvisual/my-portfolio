@@ -76,7 +76,7 @@ export const App: React.FC = () => {
           {/* 9. Proof in Numbers & Impact Metrics */}
           <ImpactStats />
 
-          {/* 10. My Games (3-column section before Footer) */}
+          {/* 10. Creative Engineering Lab (3-column section before Footer) */}
           <Games />
 
           {/* 11. Direct Contact Footer with Typewriter Email & Socials */}

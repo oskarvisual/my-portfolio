@@ -59,7 +59,7 @@ const CAREER_DATA: CareerRole[] = [
   {
     id: 'te-recluta',
     yearDisplay: '2016',
-    dateRange: 'Jan 2016 — Jan 2018',
+    dateRange: 'Feb 2016 — Jan 2018',
     badge: 'LEADERSHIP',
     role: 'Head of Technology and Development',
     company: 'Te Recluta · Online Selection Systems',
@@ -77,7 +77,7 @@ const CAREER_DATA: CareerRole[] = [
   {
     id: 'limadot',
     yearDisplay: '2018',
-    dateRange: 'Jan 2018 — Mar 2021',
+    dateRange: 'Jan 2018 — Mar 2022',
     badge: 'LEADERSHIP',
     role: 'Head of Programming Team',
     company: 'Limadot Digital Agency',
@@ -93,8 +93,8 @@ const CAREER_DATA: CareerRole[] = [
   },
   {
     id: 'laudato-si',
-    yearDisplay: '2021',
-    dateRange: 'Oct 2021 — Jun 2023',
+    yearDisplay: '2022',
+    dateRange: 'Oct 2022 — Jun 2023',
     badge: 'CONTRACT',
     role: 'Backend Developer',
     company: "Laudato Si' Movement",

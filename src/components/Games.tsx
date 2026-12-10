@@ -75,13 +75,19 @@ export const Games: React.FC = () => {
           <div className="flex items-center gap-3 mb-4">
             <span className="w-6 h-[1px] bg-accent" />
             <p className="font-mono text-xs uppercase tracking-mega-wide text-accent font-medium">
-              INTERACTIVE &amp; PLAYABLE EXPERIMENTS
+              CREATIVE ENGINEERING LAB
             </p>
           </div>
 
           <h2 className="text-4xl sm:text-5xl md:text-6xl font-sans font-bold text-ink tracking-tight">
-            My games.
+            Creative Engineering Lab.
           </h2>
+
+          <p className="font-editorial italic text-lg sm:text-xl md:text-2xl text-ink/80 mt-4 leading-relaxed font-light">
+            A collection of personal experiments exploring game development, interactive
+            experiences, AI-assisted engineering, and emerging technologies. Built out of curiosity,
+            creativity, and a passion for solving new technical challenges.
+          </p>
         </div>
 
         {/* 3-Column Grid */}

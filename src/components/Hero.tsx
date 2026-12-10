@@ -182,20 +182,21 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
 
           {/* Main Headline with High Typographic Contrast */}
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-sans tracking-tight text-ink leading-[1.08]">
-            <span className="font-extrabold block">Full-Stack</span>
+            <span className="font-extrabold block">Senior Full-Stack</span>
             <span className="font-editorial italic font-normal text-accent block mt-1 md:mt-2">
-              Developer
+              Software Engineer
             </span>
           </h1>
 
           {/* Supporting Copy */}
           <div className="space-y-2 max-w-xl text-ink-muted font-sans text-base sm:text-lg md:text-xl font-light leading-relaxed">
             <p className="text-ink font-normal">
-              I build software that sells, scales, and actually works.
+              I build intelligent software that scales, solves complex problems, and delivers real
+              business impact.
             </p>
             <p className="text-sm sm:text-base text-ink-muted">
-              15+ years building ecommerce platforms, custom applications, integrations, and
-              automation for real businesses.
+              15+ years of experience in software engineering, SaaS platforms, AI-powered systems,
+              e-commerce, and cloud architecture.
             </p>
           </div>
 

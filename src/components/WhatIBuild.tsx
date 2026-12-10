@@ -110,7 +110,7 @@ interface ServiceData {
   punchline: string;
   description: string;
   tags: string[];
-  videoSrc: string;
+  videoSrc?: string;
 }
 
 const SERVICES_DATA: ServiceData[] = [
@@ -135,8 +135,28 @@ const SERVICES_DATA: ServiceData[] = [
     videoSrc: getCdnVideoUrl(stackVideo, 'stack.mp4'),
   },
   {
-    id: 'ecommerce',
+    id: 'ai-engineering',
     number: '02',
+    category: 'Artificial Intelligence & Agentic Systems',
+    title: 'AI Engineering & Agentic Systems',
+    punchline: 'Intelligent systems built for real-world business operations.',
+    description:
+      'Design and development of AI-powered applications, autonomous agents, multi-agent orchestration, and LLM integrations. From asynchronous generation pipelines and model abstraction to MCP tools, structured outputs, guardrails, context management, and AI cost optimization.',
+    tags: [
+      'LLM APIs',
+      'MCP',
+      'Agentic AI',
+      'Ollama',
+      'Python',
+      'TypeScript',
+      'Redis',
+      'BullMQ',
+      'n8n',
+    ],
+  },
+  {
+    id: 'ecommerce',
+    number: '03',
     category: 'Architecture & Storefronts',
     title: 'Ecommerce Development & UX/UI',
     punchline: 'Storefronts built around the business — not around a template.',
@@ -147,7 +167,7 @@ const SERVICES_DATA: ServiceData[] = [
   },
   {
     id: 'integrations',
-    number: '03',
+    number: '04',
     category: 'Ecosystem & Pipelines',
     title: 'Integrations & Automation',
     punchline: 'Make your systems talk to each other without losing a single packet.',
@@ -158,7 +178,7 @@ const SERVICES_DATA: ServiceData[] = [
   },
   {
     id: 'performance',
-    number: '04',
+    number: '05',
     category: 'Infrastructure & Observability',
     title: 'Infrastructure, Performance & Observability',
     punchline: 'Faster stores. Resilient servers. Zero unexpected downtime.',
@@ -169,7 +189,7 @@ const SERVICES_DATA: ServiceData[] = [
   },
   {
     id: 'custom-apps',
-    number: '05',
+    number: '06',
     category: 'Custom Software & Delivery',
     title: 'Custom Tools & Delivery',
     punchline: 'Tested code, verified releases, and tools built when off-the-shelf won’t cut it.',
@@ -401,10 +421,13 @@ export const WhatIBuild: React.FC = () => {
                       </div>
                     </div>
 
-                    {/* Middle Grid: Narrative Copy Left (5 cols), 16:9 Video Right (7 cols) */}
+                    {/* Middle Grid: Narrative Copy Left (5 cols), 16:9 Video Right (7 cols).
+                        Stages without a demo video expand the narrative to the full 12 columns. */}
                     <div className="grid grid-cols-12 gap-6 xl:gap-8 items-center my-auto py-3">
                       {/* Left Narrative */}
-                      <div className="col-span-5 space-y-3.5">
+                      <div
+                        className={`space-y-3.5 ${service.videoSrc ? 'col-span-5' : 'col-span-12'}`}
+                      >
                         <p className="font-editorial italic text-xl xl:text-2xl text-ink leading-snug">
                           {service.punchline}
                         </p>
@@ -424,17 +447,18 @@ export const WhatIBuild: React.FC = () => {
                       </div>
 
                       {/* Right: 16:9 Media Player (Desktop only) */}
-                      <div className="col-span-7">
-                        {isDesktop &&
-                          (service.videoSrc ? (
+                      {service.videoSrc && (
+                        <div className="col-span-7">
+                          {isDesktop && (
                             <VideoStage
                               src={service.videoSrc}
                               isActive={isExpanded}
                               title={service.title}
                               shouldPreload={isSectionNear}
                             />
-                          ) : null)}
-                      </div>
+                          )}
+                        </div>
+                      )}
                     </div>
 
                     {/* Bottom Indicator */}
@@ -519,7 +543,6 @@ export const WhatIBuild: React.FC = () => {
                           />
                         ) : null)}
                     </div>
-
                     {/* Stage indicator (mobile parity with the desktop panel footer) */}
                     <div className="flex items-center justify-between text-[10px] font-mono text-ink-muted border-t border-ink/10 pt-3">
                       <span>SCROLL OR CLICK TO CYCLE CAPABILITIES</span>

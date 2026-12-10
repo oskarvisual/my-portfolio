@@ -8,7 +8,7 @@ const NAV_ITEMS = [
   { label: 'Experience', target: 'experience' },
   { label: 'Industries', target: 'industries' },
   { label: 'Numbers', target: 'numbers' },
-  { label: 'Games', target: 'games' },
+  { label: 'Lab', target: 'games' },
   { label: 'Contact', target: 'contact' },
 ];
 

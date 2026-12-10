@@ -27,11 +27,15 @@ This repository contains the source code for the personal portfolio of **Oscar F
   * A continuous top-down supermarket aisle journey featuring a shopping cart with technology plush mascots that progressively reveals technical depth across 5 scenes.
   * Responsive choreography zooms out the cart and floor on mobile while transitioning smoothly with GSAP ScrollTrigger.
 * **What I Build (Interactive Video Showcase)**:
-  * Responsive stages showcasing 4 core service areas with embedded 16:9 demonstration videos:
-    1. *Ecommerce Development* (WooCommerce HPOS, Bedrock, WP-CLI, Shopify Plus, BigCommerce)
-    2. *Integrations & Automation* (Webhooks, cron queues, ShipStation, Finale, Salesforce, n8n, Make)
-    3. *Infrastructure & Performance* (Linux, AWS, DigitalOcean, Nginx, Redis, Cloudflare, Core Web Vitals)
-    4. *Custom Tools & Delivery* (Retool, custom WP plugins, Python/CLI tools, QA testing, versioned CI deployments)
+  * Responsive stages showcasing 6 core service areas with embedded 16:9 demonstration videos:
+    1. *Engineering & Technology Stack* (PHP, Laravel, TypeScript, Python, React, Node.js, Redis, architecture)
+    2. *AI Engineering & Agentic Systems* (LLM APIs, MCP, Agentic AI, Ollama, BullMQ, guardrails, cost optimization)
+    3. *Ecommerce Development* (WooCommerce HPOS, Bedrock, WP-CLI, Shopify Plus, BigCommerce)
+    4. *Integrations & Automation* (Webhooks, cron queues, ShipStation, Finale, Salesforce, n8n, Make)
+    5. *Infrastructure & Performance* (Linux, AWS, DigitalOcean, Nginx, Redis, Cloudflare, Core Web Vitals)
+    6. *Custom Tools & Delivery* (Retool, custom WP plugins, Python/CLI tools, QA testing, versioned CI deployments)
+* **Creative Engineering Lab**:
+  * Personal experiments exploring game development, interactive experiences, and AI-assisted engineering — five playable browser titles (3D Darts, World Cup 90, Sniper Duel 1v1, Fix My Traffic, Remote Life).
 * **Recent Projects & Architectures**:
   1. **Rendr – AI Creative Studio & Multi-Tenant SaaS Platform** · *Full-Stack SaaS Platform* — Brand-aware AI generation studio with workspace-scoped multi-tenant API, async BullMQ workers, granular permissions, and an internal admin console (`● Under Construction`).
   2. **Noxgear – Custom Post-Purchase Upsell & Payment Orchestration Engine** · *Ecommerce & Payment Engineering* — One-click post-purchase upsells on WooCommerce + Stripe UPE with reusable payment methods, dynamic 3D Secure, token-based transaction security, and ShipStation fulfillment sync.
